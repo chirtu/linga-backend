@@ -1,6 +1,9 @@
 
 from fastapi import FastAPI
-from app.api.v1.translator import router
+
+from app.api.v1.translator import router as translation_router
+from app.api.v1.speech import router as speech_router
+
 
 app = FastAPI(
     title="Linga AI Engine",
@@ -8,7 +11,9 @@ app = FastAPI(
     version="1.0.0"
 )
 
-app.include_router(router)
+
+app.include_router(translation_router)
+app.include_router(speech_router)
 
 
 @app.get("/")
@@ -17,6 +22,7 @@ def root():
         "message": "Welcome to Linga AI Engine",
         "version": "1.0.0"
     }
+
 
 @app.get("/health")
 def health_check():
