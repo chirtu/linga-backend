@@ -7,3 +7,5 @@ __pycache__/
 tests/output/
 tests/audio
 speech.wav
+response.json
+translated.wav
