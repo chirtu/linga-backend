@@ -3,6 +3,7 @@ from fastapi import FastAPI
 
 from app.api.v1.translator import router as translation_router
 from app.api.v1.speech import router as speech_router
+from app.api.v1.tts import router as tts_router
 
 
 app = FastAPI(
@@ -14,6 +15,7 @@ app = FastAPI(
 
 app.include_router(translation_router)
 app.include_router(speech_router)
+app.include_router(tts_router)
 
 
 @app.get("/")

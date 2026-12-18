@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .DS_Store
 .pytest_cache/
+tests/output/
+tests/audio
+speech.wav
